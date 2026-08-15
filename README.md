@@ -1,8 +1,3 @@
-
-
-
-
-
 # Naur
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![IBM Bob](https://img.shields.io/badge/AI%20Engine-IBM%20Bob-052FAD?style=flat-square&logo=ibm&logoColor=white)]()
@@ -11,7 +6,13 @@
 [![SQLite](https://img.shields.io/badge/Database-SQLite3-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 [![Challenge](https://img.shields.io/badge/Event-IBM%20Bob%20AI%20Builders%20Challenge-darkgreen?style=flat-square)]()
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](https://opensource.org/licenses/MIT)
-## 1. What's the big idea?
+
+
+> **Agent-Driven Architectural Auditor & Ontological Linter**
+> Built for the IBM Bob AI Builders Challenge (Wildcard Track).
+
+### 1. What's the big idea?
+
 
 >**Project Title:** Naur (Inspired by **Peter Naur's** *Programming is Theory Building*)  
 >**Challenge Theme:** Intelligent Systems for the Future of Work
