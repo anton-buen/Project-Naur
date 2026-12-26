@@ -304,7 +304,7 @@ Because I am executing this as a solo developer, I had to make practical design 
 
 **The Team:**
 * **Antonio III Buenafe** – Developer
-* **Links:** [GitHub Profile](https://github.com/anton-buen) | [LinkedIn Profile](www.linkedin.com/in/antonio-iii-buenafe-488a1936b)
+* **Links:** [GitHub Profile](https://github.com/anton-buen) | [LinkedIn Profile](www.linkedin.com/in/antonbuenafe)
 
 **Tech Stack:** IBM Bob, Model Context Protocol (MCP), Python 3.10+, SQLite, Streamlit 
 
